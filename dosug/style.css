@@ -118,13 +118,12 @@ font-display: #707070;
 
 label {
     max-width: 400px;
-    min-width: 250px;
+    min-width: 290px;
     font-weight: bold;
 }
 
 select {
-    max-width: 400px;
-    min-width: 250px;
+    width: 400px;
     height: 42px;
     border-radius: 16px;
     border-width: 1px;
@@ -133,6 +132,13 @@ select {
     opacity: 100;
     border: 1px solid #FFFFFF;
     box-shadow: 0px 0px 50px 0px #CFCFCF40;
+    font-family: Onest;
+    font-weight: 300;
+    font-style: Light;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: -2%;
+
 }
 
 button {
@@ -146,13 +152,13 @@ button {
     padding-left: 16px;
     gap: 4px;
     border: #ffffff00;
+    font-family: Onest;
     font-weight: 500;
     font-style: Bold;
     font-size: 14px;
     line-height: 100%;
     letter-spacing: 0%;
     text-align: center;
-    font-family: Onest;
     font-style: Medium;
     box-shadow: 0px 0px 50px 0px #CFCFCF40;
 }
@@ -270,21 +276,6 @@ buttonsecondary:hover {
   padding: 20px 0;
 }
 
-.link-button {
-    display: inline-block;
-    margin-top: 10px;
-    padding: 8px 12px;
-    background-color: #4a67ff;
-    color: white;
-    text-decoration: none;
-    border-radius: 8px;
-    font-size: 14px;
-}
-
-.link-button:hover {
-    background-color: #3146d0;
-}
-
 .tags {
     font-family: Onest;
     font-weight: 200;
@@ -301,12 +292,63 @@ buttonsecondary:hover {
     padding: 20px;
 }
 
-
-
-@media (max-width: 768px) {
-   .body {
-    margin: 8;
+@media (max-width: 1200px) {
+#results {
+    display: grid;
+    grid-template-columns: 1fr; /* одна колонка */
+    width: fit-content;
+    margin: auto;
+    top: 402px;
+    height: auto;
+    gap: 24px;
+    opacity: 100;
+}
+  .container {
+    display: flex;
+    margin: 0px;
     padding: 0px;
+    gap: 4px;
+    flex-direction: column;
+}
+  .filters {
+    width: 400px;
+    flex-direction: column;
+    gap: 12px;
+}
+  .labelbox {
+    width: 400px;
+    gap: 8px;
+}
+  .label {
+    width: 400px;
+    font-weight: bold;
+}
+select {
+    width: 400px;
+    height: 42px;
+    border-radius: 16px;
+    border-width: 1px;
+    padding: 12px;
+    gap: 4px;
+    opacity: 100;
+    border: 1px solid #FFFFFF;
+    box-shadow: 0px 0px 50px 0px #CFCFCF40;
+    font-family: Onest;
+    font-weight: 300;
+    font-style: Light;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: -2%;
+}
+}
+
+@media (max-width: 660px) {
+   .body {
+    display: flex;
+    margin: auto;
+    padding: 8px;
+    align-content: center;
+    flex-direction: column;
 }
   .header-content {
     flex-direction: row;
@@ -321,32 +363,50 @@ buttonsecondary:hover {
     flex-direction: column;
 }
   .filters {
-    width: 250px;
+    width: 290px;
     flex-direction: column;
-    gap: 8px;
+    gap: 12px;
 }
   .labelbox {
-    width: 250px;
+    width: 290px;
     gap: 8px;
 }
   .label {
-    width: 250px;
+    width: 290px;
     font-weight: bold;
 }
+select {
+    width: 290px;
+    height: 42px;
+    border-radius: 16px;
+    border-width: 1px;
+    padding: 12px;
+    gap: 4px;
+    opacity: 100;
+    border: 1px solid #FFFFFF;
+    box-shadow: 0px 0px 50px 0px #CFCFCF40;
+    font-family: Onest;
+    font-weight: 300;
+    font-style: Light;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: -2%;
+
+}
   .searchbtns {
-    display: 250px;
+    display: 290px;
     flex-direction: column;
     gap: 12px;
 }
 #results {
-    display: grid;
-    grid-template-columns: 1fr; /* одна колонка */
-    width: auto;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    width: fit-content;
+    margin: auto;
+    padding: 0%;
     top: 402px;
     height: auto;
-    left: 24px;
-    padding-right: 20px;
-    padding-left: 20px;
     gap: 24px;
     opacity: 100;
 
@@ -359,7 +419,8 @@ buttonsecondary:hover {
     border-width: 1px;
     gap: 16px;
     opacity: 1;
-    padding: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
     background: #FFFFFF;
     box-shadow: 0px 0px 50px 0px #CFCFCF40;
     display: flex;
@@ -437,3 +498,4 @@ buttonsecondary {
 }
 
 }
+
