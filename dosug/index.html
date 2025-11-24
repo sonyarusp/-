@@ -5,60 +5,77 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Генератор досуга</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
     <div class="container">
 
-        <h1>Генератор досуга</h1>
+        <div class="heroblock">
 
-        <div class="filters">
+            <h1>Генератор досуга</h1>
 
-            <label>
-                Уровень усталости:
-                <select id="fatigue">
-                    <option value="">Не выбрано</option>
-                    <option value="1">Могу только лежать</option>
-                    <option value="2">Немного заработался</option>
-                    <option value="3">В целом норм</option>
-                    <option value="4">Просыпаюсь в отличном настроении</option>
-                    <option value="5">Готов свернуть горы</option>
-                </select>
-            </label>
+            <div class="filters">
 
-            <label>
-                Погода:
-                <select id="weather">
-                    <option value="">Не выбрано</option>
-                    <option value="солнечно">Солнечно</option>
-                    <option value="пасмурно">Пасмурно</option>
-                    <option value="лёгкие осадки">Лёгкие осадки</option>
-                    <option value="сильные осадки">Сильные осадки</option>
-                    <option value="очень холодно">Очень холодно</option>
-                    <option value="очень жарко">Очень жарко</option>
-                    <option value="домашняя атмосфера">Домашняя атмосфера</option>
-                </select>
-            </label>
+                <div class="labelbox">
+                    <label>
+                        <h2>Усталость</h2>
+                        <select id="fatigue">
+                            <option value="">Не выбрано</option>
+                            <option value="1">Могу только лежать</option>
+                            <option value="2">Немного заработался</option>
+                            <option value="3">В целом норм</option>
+                            <option value="4">Просыпаюсь в отличном настроении</option>
+                            <option value="5">Готов свернуть горы</option>
+                        </select>
+                    </label>
+                </div>
 
-            <label>
-                Бюджет:
-                <select id="budget">
-                    <option value="">Не выбрано</option>
-                    <option value="1">денег ноль</option>
-                    <option value="2">до 500₽</option>
-                    <option value="3">до 5000₽</option>
-                    <option value="4">до 10000₽</option>
-                    <option value="5">владелец ТЦ</option>
-                </select>
-            </label>
+                <div class="labelbox">
+                    <label>
+                        <h2>Погода</h2>
+                        <select id="weather">
+                            <option value="">Не выбрано</option>
+                            <option value="солнечно">Солнечно</option>
+                            <option value="пасмурно">Пасмурно</option>
+                            <option value="лёгкие осадки">Лёгкие осадки</option>
+                            <option value="сильные осадки">Сильные осадки</option>
+                            <option value="очень холодно">Очень холодно</option>
+                            <option value="очень жарко">Очень жарко</option>
+                            <option value="домашняя атмосфера">Домашняя атмосфера</option>
+                        </select>
+                    </label>
+                </div>
 
-            <button id="applyFiltersBtn">Подобрать</button>
-            <button id="resetBtn">Сбросить</button>
+                <div class="labelbox">
+                    <label>
+                        <h2>Бюджет</h2>
+                        <select id="budget">
+                            <option value="">Не выбрано</option>
+                            <option value="1">денег ноль</option>
+                            <option value="2">до 500₽</option>
+                            <option value="3">до 5000₽</option>
+                            <option value="4">до 10000₽</option>
+                            <option value="5">владелец ТЦ</option>
+                        </select>
+                    </label>
+                </div>
 
+            </div>
+
+                <h4>Можно выбрать только один фильтр, если хочется</h4>
+
+            <div class="searchbtns">
+                    
+                    <button id="applyFiltersBtn">Найти</button>
+                    <buttonsecondary id="resetBtn">Сбросить</buttonsecondary>
+            
+            </div>
         </div>
 
-        <h2>Результаты:</h2>
         <div id="results"></div>
 
     </div>

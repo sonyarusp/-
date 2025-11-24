@@ -1,61 +1,273 @@
 body {
-    font-family: Arial, sans-serif;
-    background: #f7f7f7;
+    font-family: Onest, sans-serif;
+    background: #ffffff;
     margin: 0;
     padding: 20px;
 }
 
+h1{
+font-family: Onest;
+font-weight: 700;
+font-style: Bold;
+font-size: 36px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+margin: 0px;
+}
+h2 {
+font-family: Onest;
+font-weight: 700;
+font-style: Bold;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+}
+h3 {
+font-family: Onest;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+margin: 0px;
+}
+h4 {
+font-family: Onest;
+font-weight: 400;
+font-style: Regular;
+font-size: 12px;
+line-height: 100%;
+letter-spacing: -2%;
+text-align: center;
+margin: 0px;
+}
+
+h6 {
+  font-family: Onest;
+    font-weight: 200;
+    font-style: ExtraLight;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: -2%;
+    margin: 0px;
+}
+
+p {
+font-family: Onest;
+font-weight: 200;
+font-style: ExtraLight;
+font-size: 12px;
+line-height: 100%;
+letter-spacing: -2%;
+}
+
+option {
+font-family: Onest;
+font-weight: 300;
+font-style: Light;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: -2%;
+font-display: #707070;
+
+}
+
 .container {
-    max-width: 700px;
-    margin: 0 auto;
-    background: white;
+    max-width: auto;
+    margin: 24px;
     padding: 20px;
-    border-radius: 8px;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    gap: 20px;
+}
+
+.heroblock{
+    top: 111px;
+    gap: 24px;
+    margin: 24px;
+    padding-bottom: 12px;
+    text-align: center;
+    display: flex;
+    flex-direction: column; /* или row — в зависимости от структуры */
+    justify-content: center; /* по вертикали, когда flex-direction: column */
+    align-items: center;     /* по горизонтали */
 }
 
 .filters {
     display: flex;
-    flex-direction: column;
-    gap: 15px;
+    align-items: center;
+    flex-direction: row;
+    gap: 24px;
+}
+
+
+.searchbtns {
+    display: flex;
+    flex-direction: row;
+    flex-grow: 1;
+    gap: 16px;
+}
+
+.labelbox {
+    max-width: 400px;
+    min-width: 250px;
+    gap: 16px;
+    text-align: center
+
 }
 
 label {
-    display: flex;
-    flex-direction: column;
+    max-width: 400px;
+    min-width: 250px;
     font-weight: bold;
 }
 
 select {
-    margin-top: 5px;
-    padding: 8px;
-    border-radius: 6px;
-    border: 1px solid #ccc;
+    max-width: 400px;
+    min-width: 250px;
+    height: 42px;
+    border-radius: 16px;
+    border-width: 1px;
+    padding: 12px;
+    gap: 4px;
+    opacity: 100;
+    border: 1px solid #FFFFFF;
+    box-shadow: 0px 0px 50px 0px #CFCFCF40;
 }
 
 button {
-    padding: 10px;
-    background: #673ab7;
-    color: white;
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
-    font-size: 16px;
+    background: #E4FAFF;
+    height: auto;
+    width: 200px;
+    border-radius: 24px;
+    padding-top: 12px;
+    padding-right: 16px;
+    padding-bottom: 12px;
+    padding-left: 16px;
+    gap: 4px;
+    border: #ffffff00;
+    font-weight: 500;
+    font-style: Bold;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    font-family: Onest;
+    font-style: Medium;
+    box-shadow: 0px 0px 50px 0px #CFCFCF40;
 }
 
 button:hover {
-    background: #5a2faf;
+    background: #DFFED1;
+    cursor: pointer;
 }
 
+buttonsecondary {
+    background: #E3FAFF33;
+    height: auto;
+    width: 200px;
+    border-radius: 24px;
+    padding-top: 12px;
+    padding-right: 16px;
+    padding-bottom: 12px;
+    padding-left: 16px;
+    gap: 4px;
+    opacity: 100;
+    font-weight: 500;
+    font-style: Bold;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    font-family: Onest;
+    font-style: Medium;
+    box-shadow: 0px 0px 50px 0px #CFCFCF40;
+}
+
+buttonsecondary:hover {
+    cursor: pointer;
+    background: #DFFED166;
+}
+
+
 #results {
-    margin-top: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* две колонки */
+    width: 1080px;
+    top: 402px;
+    height: auto;
+    left: 24px;
+    padding-right: 20px;
+    padding-left: 20px;
+    gap: 24px;
+    opacity: 100;
+    margin: auto;
+
 }
 
 .activity-card {
-    background: #eee;
-    padding: 12px;
-    border-radius: 6px;
-    margin-bottom: 10px;
+    width: 517px;
+    height: 159px;
+    border-radius: 24px;
+    border-width: 1px;
+    gap: 12px;
+    opacity: 1;
+    padding: 20px;
+    background: #FFFFFF;
+    box-shadow: 0px 0px 50px 0px #CFCFCF40;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;   /* как в фигме — элементы по краям */
+    flex: 1;
+}
+
+.card-head {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-bottom: 24px;
+}
+
+.card-top {
+    display: flex;
+    flex-direction: row; /* горизонтальный автолейаут */
+    justify-content: space-between;             /* расстояние между заголовком / текстом / ценой */
+    height: 100%
+}
+
+.card-bottom {
+    display: flex;
+    flex-direction: row; /* копка, теги снизу */
+    justify-content: space-between;
+    align-items: flex-end;  /* выравнивание вправо */
+    height: 100%;
+}
+
+.card-price {
+    display: flex;
+    height: fit-content;
+    padding: 4px 8px;
+    border-radius: 20px;
+    font-size: 13px;
+    background: #F5E6FF;
+    font-style: SemiBold;
+
+}
+
+.card-tags {
+    font-size: 12px;
+    color: #777;
+    margin-top: 12px;
+}
+
+.header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
 }
 
 .link-button {
@@ -74,12 +286,154 @@ button:hover {
 }
 
 .tags {
-    font-size: 11px;
-    opacity: 0.7;
-    margin-top: 6px;
+    font-family: Onest;
+    font-weight: 200;
+    font-style: ExtraLight;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: -2%;
+    text-align: right;
+
 }
 .no-result {
     font-size: 18px;
     opacity: 0.8;
     padding: 20px;
+}
+
+
+
+@media (max-width: 768px) {
+   .body {
+    margin: 8;
+    padding: 0px;
+}
+  .header-content {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .container {
+    display: flex;
+    margin: 0px;
+    padding: 0px;
+    gap: 4px;
+    flex-direction: column;
+}
+  .filters {
+    width: 250px;
+    flex-direction: column;
+    gap: 8px;
+}
+  .labelbox {
+    width: 250px;
+    gap: 8px;
+}
+  .label {
+    width: 250px;
+    font-weight: bold;
+}
+  .searchbtns {
+    display: 250px;
+    flex-direction: column;
+    gap: 12px;
+}
+#results {
+    display: grid;
+    grid-template-columns: 1fr; /* одна колонка */
+    width: auto;
+    top: 402px;
+    height: auto;
+    left: 24px;
+    padding-right: 20px;
+    padding-left: 20px;
+    gap: 24px;
+    opacity: 100;
+
+}
+
+.activity-card {
+    width: 290px;
+    height: fit-content;
+    border-radius: 24px;
+    border-width: 1px;
+    gap: 16px;
+    opacity: 1;
+    padding: 20px;
+    background: #FFFFFF;
+    box-shadow: 0px 0px 50px 0px #CFCFCF40;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;   /* как в фигме — элементы по краям */
+    flex: 1;
+}
+.card-head {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    height: fit-content;
+}
+.card-top {
+    display: flex;
+    flex-direction: column-reverse; /* горизонтальный автолейаут */
+    gap: 12px;
+    justify-content: space-between;             /* расстояние между заголовком / текстом / ценой */
+    height: fit-content;
+}
+.card-bottom {
+    display: flex;
+    flex-direction: column; /* копка, теги снизу */
+    justify-content: space-between;
+    align-items: flex-start;  /* выравнивание вправо */
+    gap: 12px;
+    height: 100%;
+}
+.card-price {
+    display: flex;
+    height: fit-content;
+    width: fit-content;
+    padding: 4px 8px;
+    border-radius: 20px;
+    font-size: 13px;
+    background: #F5E6FF;
+    font-style: SemiBold;
+
+}
+button {
+    background: #E4FAFF;
+    height: fit-content;
+    width: 290px;
+    border-radius: 24px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    margin: auto;
+    opacity: 100;
+    font-weight: 500;
+    font-style: Bold;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    font-family: Onest;
+    font-style: Medium;
+}
+buttonsecondary {
+    background: #E3FAFF33;
+    height: fit-content;
+    width: 260px;
+    border-radius: 24px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    margin: auto;
+    opacity: 100;
+    font-weight: 500;
+    font-style: Bold;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    font-family: Onest;
+    font-style: Medium;
+}
+
 }
